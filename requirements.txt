@@ -1,0 +1,5 @@
+scapy
+psutil
+pandas
+matplotlib
+PyQt5
